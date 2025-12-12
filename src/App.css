@@ -1,0 +1,68 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+body{
+    background-color: rgb(214, 214, 214);
+}
+nav{
+    background-color: blue;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2em;
+}
+nav img{
+    width: 3em;
+}
+nav .links{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2em;
+}
+.links a{
+    color: #fff;
+    text-decoration: none;
+
+}
+nav button{
+    color: blue;
+    background-color: #fff;
+    border: none;
+    border-radius: 0.5em;
+    padding: 1em;
+}
+.L-S{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3em;
+    flex-direction: column;
+}
+.L-S h1{
+    text-align: center;
+    color: blue;
+}
+.L-S-container{
+    background-color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1em;
+    flex-direction: column;
+    padding: 2em;
+    border-radius: 1em;
+} 
+.L-S-container input{
+    border: 0.1em solid grey;
+    padding: 0.5em;
+    border-radius: 0.5em;
+}
+.L-S-container button{
+    background-color: rgb(43, 43, 255);
+    border: none;
+    color: #fff;
+    padding: 0.8em;
+    border-radius: 0.8em;
+}
